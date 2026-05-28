@@ -39,3 +39,7 @@ go run ./cmd/gatevpn
 - `r` — refresh
 - `?` — help
 - `q` — quit
+
+## Acknowledgement
+
+GateVPN was inspired by [Hayao0819/nm-vpngate](https://github.com/Hayao0819/nm-vpngate).
